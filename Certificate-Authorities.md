@@ -3,3 +3,4 @@ In development, non-signed-exchange (SXG) certificates may be used. In productio
 Certificate authorities (CAs) that are known to support generating such a certificate:
 
 * [DigiCert](https://docs.digicert.com/manage-certificates/certificate-profile-options/get-your-signed-http-exchange-certificate/)
+* [Google](https://cloud.devsite.corp.google.com/public-certificate-authority/docs)
